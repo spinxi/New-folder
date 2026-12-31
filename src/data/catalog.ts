@@ -2,1236 +2,792 @@ import { Category, Product } from "@/types/store";
 
 export const CATEGORIES: Category[] = [
   {
-    "slug": "tableware",
-    "name": {
-      "ka": "ჭურჭელი",
-      "en": "Tableware"
+    slug: "smartphones",
+    name: {
+      ka: "სმარტფონები",
+      en: "Smartphones",
     },
-    "subtitle": {
-      "ka": "კერამიკა, მინა და სერვირება",
-      "en": "Stoneware, glass & dining"
+    subtitle: {
+      ka: "iPhone, Samsung Galaxy და Xiaomi",
+      en: "iPhone, Samsung Galaxy & Xiaomi",
     },
-    "image": "/brand/category-tableware.jpg",
-    "tone": "terracotta"
+    image: "/brand/category-smartphones.jpg",
+    tone: "blue",
   },
   {
-    "slug": "kitchen",
-    "name": {
-      "ka": "სამზარეულო",
-      "en": "Kitchen"
+    slug: "audio",
+    name: {
+      ka: "აუდიო და ყურსასმენები",
+      en: "Audio & Headphones",
     },
-    "subtitle": {
-      "ka": "სამზარეულოს აქსესუარები",
-      "en": "Culinary essentials"
+    subtitle: {
+      ka: "AirPods, Sony, JBL და Marshall",
+      en: "AirPods, Sony, JBL & Marshall",
     },
-    "image": "/brand/category-kitchen.jpg",
-    "tone": "olive"
+    image: "/brand/category-audio.jpg",
+    tone: "charcoal",
   },
   {
-    "slug": "textiles",
-    "name": {
-      "ka": "ტექსტილი",
-      "en": "Textiles"
+    slug: "charging",
+    name: {
+      ka: "დამტენები და კაბელები",
+      en: "Charging & Power",
     },
-    "subtitle": {
-      "ka": "სუფრები და ხელსაწმენდები",
-      "en": "Table linen & cotton"
+    subtitle: {
+      ka: "GaN ადაპტერები, MagSafe და Power Bank",
+      en: "GaN adapters, MagSafe & Power Banks",
     },
-    "image": "/brand/textiles-3.jpg",
-    "tone": "linen"
+    image: "/brand/category-charging.jpg",
+    tone: "emerald",
   },
   {
-    "slug": "bedroom",
-    "name": {
-      "ka": "საძინებელი",
-      "en": "Bedroom"
+    slug: "cases",
+    name: {
+      ka: "ქეისები და დაცვა",
+      en: "Cases & Protection",
     },
-    "subtitle": {
-      "ka": "აბრეშუმი, ბალიშები და საბნები",
-      "en": "Silk pillowcases & bedding"
+    subtitle: {
+      ka: "MagSafe ქეისები და დამცავი მინები",
+      en: "MagSafe cases & tempered glass",
     },
-    "image": "/brand/category-bedroom.jpg",
-    "tone": "sand"
+    image: "/brand/category-cases.jpg",
+    tone: "slate",
   },
   {
-    "slug": "living-room",
-    "name": {
-      "ka": "მისაღები ოთახი",
-      "en": "Living Room"
+    slug: "wearables",
+    name: {
+      ka: "სმარტ საათები",
+      en: "Smartwatches & Tech",
     },
-    "subtitle": {
-      "ka": "სანათები და დეკორი",
-      "en": "Lamps & ceramic accents"
+    subtitle: {
+      ka: "Apple Watch, Galaxy Watch და AirTag",
+      en: "Apple Watch, Galaxy Watch & AirTag",
     },
-    "image": "/brand/living-room-5.jpg",
-    "tone": "charcoal"
+    image: "/brand/category-wearables.jpg",
+    tone: "indigo",
   },
   {
-    "slug": "bathroom",
-    "name": {
-      "ka": "სააბაზანო",
-      "en": "Bathroom"
+    slug: "gaming",
+    name: {
+      ka: "გეიმინგი და პერიფერია",
+      en: "Gaming & Accessories",
     },
-    "subtitle": {
-      "ka": "Zefiro-ს პირსახოცები და მოვლა",
-      "en": "Zefiro towels & bath care"
+    subtitle: {
+      ka: "კონტროლერები, კლავიატურები და ჰაბები",
+      en: "Controllers, keyboards & USB-C hubs",
     },
-    "image": "/brand/bathroom-3.jpg",
-    "tone": "stone"
-  }
+    image: "/brand/category-gaming.jpg",
+    tone: "titanium",
+  },
 ];
 
 export const PRODUCTS: Product[] = [
   {
-    "id": "ta-01",
-    "slug": "tableware-1",
-    "sku": "CC-TA-101",
-    "category": "tableware",
-    "name": {
-      "ka": "ფერადი ჭიქების კომპლექტი 8.8X21 სმ.",
-      "en": "Colored Glassware Set (4 pcs)"
+    id: "sm-01",
+    slug: "iphone-16-pro-256gb",
+    sku: "IM-SM-101",
+    category: "smartphones",
+    name: {
+      ka: "Apple iPhone 16 Pro 256GB",
+      en: "Apple iPhone 16 Pro 256GB",
     },
-    "description": {
-      "ka": "ფერადი ჭიქების კომპლექტი 8.8X21 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Colored Glassware Set (4 pcs). Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "6.3\" Super Retina XDR ProMotion ეკრანი, A18 Pro ჩიპი, 48MP Fusion კამერა და ტიტანის კორპუსი. ოფიციალური გარანტია i-mobile.ge-სგან.",
+      en: "6.3\" Super Retina XDR ProMotion display, A18 Pro chip, 48MP Fusion camera, and Grade 5 titanium design with official warranty.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ტიტანი / Ceramic Shield",
+      en: "Titanium / Ceramic Shield",
     },
-    "dimensions": "8.8X21 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "256 GB • 6.3\"",
+    color: {
+      ka: "Desert Titanium",
+      en: "Desert Titanium",
     },
-    "priceGel": 138,
-    "compareAtGel": 230,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 10,
-    "images": [
-      "/brand/tableware-1.jpg"
-    ],
-    "tone": "terracotta"
+    priceGel: 3899,
+    compareAtGel: 4199,
+    isNew: true,
+    isOffer: true,
+    initialStock: 8,
+    images: ["/brand/sm-01.jpg"],
+    tone: "titanium",
   },
   {
-    "id": "ta-02",
-    "slug": "tableware-2",
-    "sku": "CC-TA-102",
-    "category": "tableware",
-    "name": {
-      "ka": "ჯამი 7.2X23.9 სმ.",
-      "en": "Stoneware Serving Bowl 23.9 cm"
+    id: "sm-02",
+    slug: "iphone-16-128gb",
+    sku: "IM-SM-102",
+    category: "smartphones",
+    name: {
+      ka: "Apple iPhone 16 128GB",
+      en: "Apple iPhone 16 128GB",
     },
-    "description": {
-      "ka": "ჯამი 7.2X23.9 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Serving Bowl 23.9 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "A18 ჩიპი, Camera Control ღილაკი, 48MP ორმაგი კამერის სისტემა და ულტრათანამედროვე ფერები.",
+      en: "A18 chip, Camera Control button, 48MP dual-camera system, and all-day battery life.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ალუმინი / Ceramic Shield",
+      en: "Aluminum / Ceramic Shield",
     },
-    "dimensions": "7.2X23.9 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "128 GB • 6.1\"",
+    color: {
+      ka: "Ultramarine",
+      en: "Ultramarine",
     },
-    "priceGel": 60,
-    "compareAtGel": 75,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 12,
-    "images": [
-      "/brand/tableware-2.JPG"
-    ],
-    "tone": "linen"
+    priceGel: 2699,
+    isNew: true,
+    isOffer: false,
+    initialStock: 14,
+    images: ["/brand/sm-02.jpg"],
+    tone: "blue",
   },
   {
-    "id": "ta-03",
-    "slug": "tableware-3",
-    "sku": "CC-TA-103",
-    "category": "tableware",
-    "name": {
-      "ka": "ფიალა 6.5X14 სმ.",
-      "en": "Stoneware Cereal Bowl 14 cm"
+    id: "sm-03",
+    slug: "samsung-galaxy-s25-ultra-512gb",
+    sku: "IM-SM-103",
+    category: "smartphones",
+    name: {
+      ka: "Samsung Galaxy S25 Ultra 512GB",
+      en: "Samsung Galaxy S25 Ultra 512GB",
     },
-    "description": {
-      "ka": "ფიალა 6.5X14 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Cereal Bowl 14 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "Snapdragon 8 Elite, ჩაშენებული S Pen, 200MP პრო-კამერა და Galaxy AI ფუნქციები 6.9\" Dynamic AMOLED 2X ეკრანზე.",
+      en: "Snapdragon 8 Elite, built-in S Pen, 200MP pro camera, and Galaxy AI on a 6.9\" Dynamic AMOLED 2X display.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ტიტანი / Gorilla Armor",
+      en: "Titanium / Gorilla Armor",
     },
-    "dimensions": "6.5X14 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "512 GB • 6.9\"",
+    color: {
+      ka: "Titanium Gray",
+      en: "Titanium Gray",
     },
-    "priceGel": 40,
-    "compareAtGel": 50,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 14,
-    "images": [
-      "/brand/tableware-3.JPG"
-    ],
-    "tone": "sand"
+    priceGel: 3749,
+    compareAtGel: 4099,
+    isNew: true,
+    isOffer: true,
+    initialStock: 6,
+    images: ["/brand/sm-03.jpg"],
+    tone: "charcoal",
   },
   {
-    "id": "ta-04",
-    "slug": "tableware-4",
-    "sku": "CC-TA-104",
-    "category": "tableware",
-    "name": {
-      "ka": "ჯამი 5.1X21.8 სმ.",
-      "en": "Stoneware Pasta Bowl 21.8 cm"
+    id: "sm-04",
+    slug: "xiaomi-14t-pro-512gb",
+    sku: "IM-SM-104",
+    category: "smartphones",
+    name: {
+      ka: "Xiaomi 14T Pro 512GB",
+      en: "Xiaomi 14T Pro 512GB",
     },
-    "description": {
-      "ka": "ჯამი 5.1X21.8 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Pasta Bowl 21.8 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "Leica Summilux ოპტიკა, 144Hz AMOLED ეკრანი და 120W HyperCharge სწრაფი დამუხტვა.",
+      en: "Leica Summilux optics, 144Hz AMOLED display, and 120W HyperCharge fast charging.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ალუმინის ჩარჩო",
+      en: "Aluminum Frame",
     },
-    "dimensions": "5.1X21.8 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "512 GB • 6.67\"",
+    color: {
+      ka: "Titan Black",
+      en: "Titan Black",
     },
-    "priceGel": 88,
-    "compareAtGel": 110,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 16,
-    "images": [
-      "/brand/tableware-4.JPG"
-    ],
-    "tone": "olive"
+    priceGel: 1949,
+    compareAtGel: 2199,
+    isNew: false,
+    isOffer: true,
+    initialStock: 11,
+    images: ["/brand/sm-04.jpg"],
+    tone: "slate",
   },
   {
-    "id": "ta-05",
-    "slug": "tableware-5",
-    "sku": "CC-TA-105",
-    "category": "tableware",
-    "name": {
-      "ka": "თეფში 27 სმ.",
-      "en": "Stoneware Dinner Plate 27 cm"
+    id: "au-01",
+    slug: "apple-airpods-pro-2-usbc",
+    sku: "IM-AU-201",
+    category: "audio",
+    name: {
+      ka: "Apple AirPods Pro 2 (USB-C)",
+      en: "Apple AirPods Pro 2 (USB-C)",
     },
-    "description": {
-      "ka": "თეფში 27 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Dinner Plate 27 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "H2 ჩიპი, 2x უფრო ძლიერი აქტიური ხმაურის დახშობა (ANC), Adaptive Audio და MagSafe USB-C ქეისი.",
+      en: "H2 chip, up to 2x Active Noise Cancellation, Adaptive Audio, and MagSafe Charging Case (USB-C).",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "პოლიკარბონატი / IP54",
+      en: "Polycarbonate / IP54",
     },
-    "dimensions": "სტანდარტული",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "USB-C • MagSafe",
+    color: {
+      ka: "White",
+      en: "White",
     },
-    "priceGel": 60,
-    "compareAtGel": 75,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 3,
-    "images": [
-      "/brand/tableware-5.JPG"
-    ],
-    "tone": "charcoal"
+    priceGel: 749,
+    compareAtGel: 849,
+    isNew: false,
+    isOffer: true,
+    initialStock: 18,
+    images: ["/brand/au-01.jpg"],
+    tone: "slate",
   },
   {
-    "id": "ta-06",
-    "slug": "tableware-6",
-    "sku": "CC-TA-106",
-    "category": "tableware",
-    "name": {
-      "ka": "თეფში 16.5 სმ.",
-      "en": "Stoneware Side Plate 16.5 cm"
+    id: "au-02",
+    slug: "sony-wh-1000xm5",
+    sku: "IM-AU-202",
+    category: "audio",
+    name: {
+      ka: "Sony WH-1000XM5 Wireless ANC",
+      en: "Sony WH-1000XM5 Wireless ANC",
     },
-    "description": {
-      "ka": "თეფში 16.5 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Side Plate 16.5 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "ინდუსტრიის ლიდერი ხმაურის დახშობა 8 მიკროფონით, 30 საათამდე მუშაობა და მრავალმოწყობილობიანი Bluetooth კავშირი.",
+      en: "Industry-leading noise cancellation with 8 microphones, 30-hour battery life, and multipoint Bluetooth.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ეკო-ტყავი / კომპოზიტი",
+      en: "Soft-fit Leather / Composite",
     },
-    "dimensions": "სტანდარტული",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "30 სთ ავტონომია",
+    color: {
+      ka: "Midnight Black",
+      en: "Midnight Black",
     },
-    "priceGel": 40,
-    "compareAtGel": 50,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 20,
-    "images": [
-      "/brand/tableware-6.JPG"
-    ],
-    "tone": "stone"
+    priceGel: 999,
+    compareAtGel: 1149,
+    isNew: false,
+    isOffer: true,
+    initialStock: 9,
+    images: ["/brand/au-02.jpg"],
+    tone: "charcoal",
   },
   {
-    "id": "ki-01",
-    "slug": "kitchen-1",
-    "sku": "CC-KI-111",
-    "category": "kitchen",
-    "name": {
-      "ka": "ყინულის სათლი LINEA PERLATO",
-      "en": "Linea Perlato Ice Bucket"
+    id: "au-03",
+    slug: "jbl-flip-6-speaker",
+    sku: "IM-AU-203",
+    category: "audio",
+    name: {
+      ka: "JBL Flip 6 პორტატული დინამიკი",
+      en: "JBL Flip 6 Portable Speaker",
     },
-    "description": {
-      "ka": "ყინულის სათლი LINEA PERLATO. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Linea Perlato Ice Bucket. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "IP67 წყალგამძლე და მტვერგამძლე კორპუსი, ძლიერი JBL Original Pro Sound და 12 საათამდე მუსიკა.",
+      en: "IP67 waterproof & dustproof portable speaker with bold JBL Original Pro Sound and 12h playtime.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ტექსტილი / რეზინი (IP67)",
+      en: "Fabric / Rubber (IP67)",
     },
-    "dimensions": "15X15.5 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "30W • Bluetooth 5.1",
+    color: {
+      ka: "Squad / Black",
+      en: "Black",
     },
-    "priceGel": 192,
-    "compareAtGel": 240,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 10,
-    "images": [
-      "/brand/kitchen-1.jpg"
-    ],
-    "tone": "linen"
+    priceGel: 329,
+    isNew: false,
+    isOffer: false,
+    initialStock: 16,
+    images: ["/brand/au-03.jpg"],
+    tone: "blue",
   },
   {
-    "id": "ki-02",
-    "slug": "kitchen-2",
-    "sku": "CC-KI-112",
-    "category": "kitchen",
-    "name": {
-      "ka": "სამზარეულოს აქსესუარების ჩასადები",
-      "en": "Stoneware Utensil Holder"
+    id: "au-04",
+    slug: "marshall-major-v",
+    sku: "IM-AU-204",
+    category: "audio",
+    name: {
+      ka: "Marshall Major V Wireless",
+      en: "Marshall Major V Wireless",
     },
-    "description": {
-      "ka": "სამზარეულოს აქსესუარების ჩასადები. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Utensil Holder. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "100+ საათი უსადენო მუშაობა, კლასიკური Marshall დიზაინი და უსადენო დამუხტვის მხარდაჭერა.",
+      en: "100+ hours of wireless playtime, signature Marshall sound, and built-in wireless charging.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ტექსტურირებული ვინილი",
+      en: "Textured Vinyl",
     },
-    "dimensions": "სტანდარტული",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "100+ სთ ბატარეა",
+    color: {
+      ka: "Classic Black",
+      en: "Classic Black",
     },
-    "priceGel": 68.8,
-    "compareAtGel": 86,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 12,
-    "images": [
-      "/brand/kitchen-2.jpg"
-    ],
-    "tone": "sand"
+    priceGel: 459,
+    isNew: true,
+    isOffer: false,
+    initialStock: 10,
+    images: ["/brand/au-04.jpg"],
+    tone: "titanium",
   },
   {
-    "id": "ki-03",
-    "slug": "kitchen-3",
-    "sku": "CC-KI-113",
-    "category": "kitchen",
-    "name": {
-      "ka": "სადილის კოვზის დასადები",
-      "en": "Stoneware Spoon Rest"
+    id: "ch-01",
+    slug: "anker-prime-67w-gan",
+    sku: "IM-CH-301",
+    category: "charging",
+    name: {
+      ka: "Anker Prime 67W GaN 3-Port დამტენი",
+      en: "Anker Prime 67W GaN 3-Port Charger",
     },
-    "description": {
-      "ka": "სადილის კოვზის დასადები. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Spoon Rest. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "კომპაქტური GaN ტექნოლოგიის დამტენი 2x USB-C და 1x USB-A პორტით — იდეალურია MacBook-ისა და iPhone-ისთვის.",
+      en: "Ultra-compact GaN charger with 2x USB-C and 1x USB-A ports for MacBook, iPad, and iPhone.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "GaN ნახევარგამტარი",
+      en: "GaN Tech",
     },
-    "dimensions": "სიგრძე - 17 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "67W • 3 პორტი",
+    color: {
+      ka: "Space Black",
+      en: "Space Black",
     },
-    "priceGel": 32,
-    "compareAtGel": 40,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 14,
-    "images": [
-      "/brand/kitchen-3.jpg"
-    ],
-    "tone": "olive"
+    priceGel: 169,
+    isNew: true,
+    isOffer: false,
+    initialStock: 22,
+    images: ["/brand/ch-01.jpg"],
+    tone: "emerald",
   },
   {
-    "id": "ki-04",
-    "slug": "kitchen-4",
-    "sku": "CC-KI-114",
-    "category": "kitchen",
-    "name": {
-      "ka": "კონტეინერი 18 სმ.",
-      "en": "Stoneware Storage Canister 18 cm"
+    id: "ch-02",
+    slug: "apple-magsafe-charger-2m",
+    sku: "IM-CH-302",
+    category: "charging",
+    name: {
+      ka: "Apple MagSafe უსადენო დამტენი (2მ)",
+      en: "Apple MagSafe Charger (2m USB-C)",
     },
-    "description": {
-      "ka": "კონტეინერი 18 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Storage Canister 18 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "25W-მდე სწრაფი უსადენო დამუხტვა iPhone 16 სერიისთვის, ზუსტი მაგნიტური ფიქსაციით და ნაქსოვი კაბელით.",
+      en: "Up to 25W faster wireless charging for iPhone 16 with snap-on magnetic alignment and 2m woven cable.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ალუმინი / ნაქსოვი კაბელი",
+      en: "Aluminum / Woven Cable",
     },
-    "dimensions": "სტანდარტული",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "25W • 2 მეტრი",
+    color: {
+      ka: "Silver",
+      en: "Silver",
     },
-    "priceGel": 68.8,
-    "compareAtGel": 86,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 16,
-    "images": [
-      "/brand/kitchen-4.jpg"
-    ],
-    "tone": "charcoal"
+    priceGel: 149,
+    isNew: false,
+    isOffer: false,
+    initialStock: 19,
+    images: ["/brand/ch-02.jpg"],
+    tone: "slate",
   },
   {
-    "id": "ki-05",
-    "slug": "kitchen-5",
-    "sku": "CC-KI-115",
-    "category": "kitchen",
-    "name": {
-      "ka": "კონტეინერი 10.5X17 სმ.",
-      "en": "Stoneware Storage Jar 10.5×17 cm"
+    id: "ch-03",
+    slug: "baseus-20000-65w-powerbank",
+    sku: "IM-CH-303",
+    category: "charging",
+    name: {
+      ka: "Baseus 20,000mAh 65W PD Power Bank",
+      en: "Baseus 20,000mAh 65W PD Power Bank",
     },
-    "description": {
-      "ka": "კონტეინერი 10.5X17 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Storage Jar 10.5×17 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "მძლავრი პორტატული ბატარეა LED დისპლეით — ტენის ლეპტოპს, პლანშეტს და სმარტფონს ერთდროულად.",
+      en: "High-capacity 65W PD power bank with digital LED display, capable of fast-charging laptops and phones.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "მეტალი / პოლიკარბონატი",
+      en: "Metal / Polycarbonate",
     },
-    "dimensions": "სტანდარტული",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "20,000 mAh • 65W",
+    color: {
+      ka: "Dark Gray",
+      en: "Dark Gray",
     },
-    "priceGel": 81.6,
-    "compareAtGel": 102,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 3,
-    "images": [
-      "/brand/kitchen-5.jpg"
-    ],
-    "tone": "stone"
+    priceGel: 189,
+    compareAtGel: 229,
+    isNew: false,
+    isOffer: true,
+    initialStock: 15,
+    images: ["/brand/ch-03.jpg"],
+    tone: "charcoal",
   },
   {
-    "id": "ki-06",
-    "slug": "kitchen-6",
-    "sku": "CC-KI-116",
-    "category": "kitchen",
-    "name": {
-      "ka": "კონტეინერი 10X13 სმ.",
-      "en": "Stoneware Storage Jar 10×13 cm"
+    id: "ch-04",
+    slug: "ugreen-usbc-240w-cable",
+    sku: "IM-CH-304",
+    category: "charging",
+    name: {
+      ka: "Ugreen USB-C 240W ნაქსოვი კაბელი (2მ)",
+      en: "Ugreen Braided USB-C 240W Cable (2m)",
     },
-    "description": {
-      "ka": "კონტეინერი 10X13 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Storage Jar 10×13 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "გამძლე ნეილონის ნაქსოვი კაბელი E-Marker ჩიპით, 240W-მდე სიმძლავრის გადაცემისთვის.",
+      en: "Durable nylon-braided cable with E-Marker chip supporting up to 240W PD 3.1 fast charging.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ნეილონი / ალუმინი",
+      en: "Braided Nylon / Aluminum",
     },
-    "dimensions": "სტანდარტული",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "240W • 2 მეტრი",
+    color: {
+      ka: "Space Gray",
+      en: "Space Gray",
     },
-    "priceGel": 60.8,
-    "compareAtGel": 76,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 20,
-    "images": [
-      "/brand/kitchen-6.jpg"
-    ],
-    "tone": "terracotta"
+    priceGel: 45,
+    isNew: false,
+    isOffer: false,
+    initialStock: 40,
+    images: ["/brand/ch-04.jpg"],
+    tone: "blue",
   },
   {
-    "id": "te-01",
-    "slug": "textiles-1",
-    "sku": "CC-TE-121",
-    "category": "textiles",
-    "name": {
-      "ka": "ლანგარი 2.7X22.6X32.7 სმ.",
-      "en": "Stoneware Rectangular Platter"
+    id: "ca-01",
+    slug: "apple-silicone-magsafe-16pro",
+    sku: "IM-CA-401",
+    category: "cases",
+    name: {
+      ka: "Apple Silicone Case MagSafe (iPhone 16 Pro)",
+      en: "Apple Silicone Case with MagSafe (iPhone 16 Pro)",
     },
-    "description": {
-      "ka": "ლანგარი 2.7X22.6X32.7 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stoneware Rectangular Platter. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "ორიგინალი სილიკონის ქეისი მიკროფიბრის შიდა საფარით, MagSafe მაგნიტებით და Camera Control მხარდაჭერით.",
+      en: "Silky-soft silicone exterior with microfiber lining, built-in MagSafe, and Camera Control support.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "სილიკონი / მიკროფიბრა",
+      en: "Silicone / Microfiber",
     },
-    "dimensions": "2.7X22.6X32.7 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "iPhone 16 Pro",
+    color: {
+      ka: "Denim Blue",
+      en: "Denim Blue",
     },
-    "priceGel": 176,
-    "compareAtGel": 220,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 10,
-    "images": [
-      "/brand/textiles-1.JPG"
-    ],
-    "tone": "sand"
+    priceGel: 159,
+    isNew: true,
+    isOffer: false,
+    initialStock: 20,
+    images: ["/brand/ca-01.jpg"],
+    tone: "blue",
   },
   {
-    "id": "te-02",
-    "slug": "textiles-2",
-    "sku": "CC-TE-122",
-    "category": "textiles",
-    "name": {
-      "ka": "ხელსაწმენდი 42X42 სმ. კომპლექტი",
-      "en": "Pure Cotton Napkins (Set of 2)"
+    id: "ca-02",
+    slug: "spigen-ultra-hybrid-magfit",
+    sku: "IM-CA-402",
+    category: "cases",
+    name: {
+      ka: "Spigen Ultra Hybrid MagFit ქეისი",
+      en: "Spigen Ultra Hybrid MagFit Case",
     },
-    "description": {
-      "ka": "ხელსაწმენდი 42X42 სმ. კომპლექტი. 100% კოტონი. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Pure Cotton Napkins (Set of 2). Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "გამჭვირვალე დამცავი ქეისი Air Cushion დარტყმაგამძლე კუთხეებით და MagSafe რგოლით.",
+      en: "Crystal-clear hybrid case with Air Cushion drop protection and integrated MagFit ring.",
     },
-    "material": {
-      "ka": "100% კოტონი",
-      "en": "100% კოტონი"
+    material: {
+      ka: "TPU / პოლიკარბონატი",
+      en: "TPU / Polycarbonate",
     },
-    "dimensions": "42X42 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "iPhone 16 / 16 Pro",
+    color: {
+      ka: "Frost Clear",
+      en: "Frost Clear",
     },
-    "priceGel": 45.6,
-    "compareAtGel": 57,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 12,
-    "images": [
-      "/brand/textiles-2.jpg"
-    ],
-    "tone": "olive"
+    priceGel: 79,
+    compareAtGel: 99,
+    isNew: false,
+    isOffer: true,
+    initialStock: 28,
+    images: ["/brand/ca-02.jpg"],
+    tone: "slate",
   },
   {
-    "id": "te-03",
-    "slug": "textiles-3",
-    "sku": "CC-TE-123",
-    "category": "textiles",
-    "name": {
-      "ka": "სუფრა 140X200 სმ.",
-      "en": "Pure Cotton Tablecloth 140×200 cm"
+    id: "ca-03",
+    slug: "belkin-ultraglass-2",
+    sku: "IM-CA-403",
+    category: "cases",
+    name: {
+      ka: "Belkin UltraGlass 2 დამცავი მინა",
+      en: "Belkin UltraGlass 2 Screen Protector",
     },
-    "description": {
-      "ka": "სუფრა 140X200 სმ.. 100% კოტონი. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Pure Cotton Tablecloth 140×200 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "ორმაგად გამაგრებული ლითიუმ-ალუმინოსილიკატური მინა 0.29 მმ სისქით და მარტივი დასაკრობი ჩარჩოთი.",
+      en: "Double-strengthened lithium aluminosilicate glass (0.29mm) with Easy Align tray.",
     },
-    "material": {
-      "ka": "100% კოტონი",
-      "en": "100% კოტონი"
+    material: {
+      ka: "გამაგრებული მინა 9H",
+      en: "Tempered Glass 9H",
     },
-    "dimensions": "140X200 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "0.29 მმ • 9H",
+    color: {
+      ka: "Clear",
+      en: "Clear",
     },
-    "priceGel": 256,
-    "compareAtGel": 320,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 14,
-    "images": [
-      "/brand/textiles-3.jpg"
-    ],
-    "tone": "charcoal"
+    priceGel: 89,
+    isNew: false,
+    isOffer: false,
+    initialStock: 35,
+    images: ["/brand/ca-03.jpg"],
+    tone: "indigo",
   },
   {
-    "id": "te-04",
-    "slug": "textiles-4",
-    "sku": "CC-TE-124",
-    "category": "textiles",
-    "name": {
-      "ka": "სალათის კოვზების კომპლექტი LINEA PERLATO",
-      "en": "Linea Perlato Salad Servers"
+    id: "ca-04",
+    slug: "pitaka-aramid-magez-case",
+    sku: "IM-CA-404",
+    category: "cases",
+    name: {
+      ka: "Pitaka Aramid Fiber MagEZ ქეისი",
+      en: "Pitaka Aramid Fiber MagEZ Case",
     },
-    "description": {
-      "ka": "სალათის კოვზების კომპლექტი LINEA PERLATO. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Linea Perlato Salad Servers. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "ულტრათხელი 600D არამიდის (კევლარის) ბოჭკოს ქეისი — მხოლოდ 18 გრამი, MagSafe-ის სრული თავსებადობით.",
+      en: "Aerospace-grade 600D aramid fiber case weighing just 18g with slim MagSafe integration.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "600D არამიდის ბოჭკო",
+      en: "600D Aramid Fiber",
     },
-    "dimensions": "23.8 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "0.95 მმ • 18 გ",
+    color: {
+      ka: "Black/Grey Twill",
+      en: "Black/Grey Twill",
     },
-    "priceGel": 200,
-    "compareAtGel": 250,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 16,
-    "images": [
-      "/brand/textiles-4.jpg"
-    ],
-    "tone": "stone"
+    priceGel: 199,
+    isNew: true,
+    isOffer: false,
+    initialStock: 12,
+    images: ["/brand/ca-04.jpg"],
+    tone: "charcoal",
   },
   {
-    "id": "te-05",
-    "slug": "textiles-5",
-    "sku": "CC-TE-125",
-    "category": "textiles",
-    "name": {
-      "ka": "სერვირების დანა LINEA PERLATO",
-      "en": "Linea Perlato Serving Knife"
+    id: "we-01",
+    slug: "apple-watch-series-10-46mm",
+    sku: "IM-WE-501",
+    category: "wearables",
+    name: {
+      ka: "Apple Watch Series 10 GPS 46mm",
+      en: "Apple Watch Series 10 GPS 46mm",
     },
-    "description": {
-      "ka": "სერვირების დანა LINEA PERLATO. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Linea Perlato Serving Knife. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "ყველაზე თხელი Apple Watch ფართო კუთხის OLED ეკრანით, სწრაფი დამუხტვით (80% 30 წუთში) და ჯანმრთელობის სენსორებით.",
+      en: "Thinnest Apple Watch ever with wide-angle OLED display, 30-min fast charging, and advanced health tracking.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ალუმინი / Ion-X მინა",
+      en: "Aluminum / Ion-X Glass",
     },
-    "dimensions": "25 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "46 მმ • S10 SiP",
+    color: {
+      ka: "Jet Black",
+      en: "Jet Black",
     },
-    "priceGel": 40,
-    "compareAtGel": 50,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 3,
-    "images": [
-      "/brand/textiles-5.jpg"
-    ],
-    "tone": "terracotta"
+    priceGel: 1399,
+    isNew: true,
+    isOffer: false,
+    initialStock: 7,
+    images: ["/brand/we-01.jpg"],
+    tone: "indigo",
   },
   {
-    "id": "te-06",
-    "slug": "textiles-6",
-    "sku": "CC-TE-126",
-    "category": "textiles",
-    "name": {
-      "ka": "სპაგეტის კოვზი LINEA PERLATO",
-      "en": "Linea Perlato Spaghetti Server"
+    id: "we-02",
+    slug: "samsung-galaxy-watch-7-44mm",
+    sku: "IM-WE-502",
+    category: "wearables",
+    name: {
+      ka: "Samsung Galaxy Watch 7 44mm",
+      en: "Samsung Galaxy Watch 7 44mm",
     },
-    "description": {
-      "ka": "სპაგეტის კოვზი LINEA PERLATO. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Linea Perlato Spaghetti Server. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "3nm პროცესორი, ორმაგი სიხშირის GPS, BioActive სენსორი და Galaxy AI ძილისა და ვარჯიშის ანალიზი.",
+      en: "3nm processor, dual-frequency GPS, BioActive sensor, and Galaxy AI wellness insights.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ალუმინი / საფირონის მინა",
+      en: "Aluminum / Sapphire Crystal",
     },
-    "dimensions": "25 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "44 მმ • Wear OS",
+    color: {
+      ka: "Green",
+      en: "Green",
     },
-    "priceGel": 72,
-    "compareAtGel": 90,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 20,
-    "images": [
-      "/brand/textiles-6.jpg"
-    ],
-    "tone": "linen"
+    priceGel: 799,
+    compareAtGel: 929,
+    isNew: false,
+    isOffer: true,
+    initialStock: 9,
+    images: ["/brand/we-02.jpg"],
+    tone: "emerald",
   },
   {
-    "id": "be-01",
-    "slug": "bedroom-1",
-    "sku": "CC-BE-131",
-    "category": "bedroom",
-    "name": {
-      "ka": "აბრეშუმის ბალიშის პირი 50X80 სმ.",
-      "en": "Pure Silk Pillowcase 50×80 cm"
+    id: "we-03",
+    slug: "apple-airtag-4pack",
+    sku: "IM-WE-503",
+    category: "wearables",
+    name: {
+      ka: "Apple AirTag (4 ცალიანი კომპლექტი)",
+      en: "Apple AirTag (4-Pack)",
     },
-    "description": {
-      "ka": "აბრეშუმის ბალიშის პირი 50X80 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Pure Silk Pillowcase 50×80 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "იპოვე გასაღები, ჩანთა ან ბარგი Find My ქსელით და U1 Precision Finding ტექნოლოგიით.",
+      en: "Keep track of keys, luggage, and bags with Apple's Find My network and Precision Finding.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "უჟანგავი ფოლადი / IP67",
+      en: "Stainless Steel / IP67",
     },
-    "dimensions": "50X80 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "4 ცალი • CR2032",
+    color: {
+      ka: "Silver / White",
+      en: "Silver / White",
     },
-    "priceGel": 460,
-    "isNew": true,
-    "isOffer": false,
-    "initialStock": 10,
-    "images": [
-      "/brand/bedroom-1.jpg"
-    ],
-    "tone": "olive"
+    priceGel: 349,
+    isNew: false,
+    isOffer: false,
+    initialStock: 14,
+    images: ["/brand/we-03.jpg"],
+    tone: "slate",
   },
   {
-    "id": "be-02",
-    "slug": "bedroom-2",
-    "sku": "CC-BE-132",
-    "category": "bedroom",
-    "name": {
-      "ka": "აბრეშუმის ბალიშის პირი 50X80 სმ.",
-      "en": "Pure Silk Pillowcase Ivory 50×80 cm"
+    id: "we-04",
+    slug: "xiaomi-smart-band-9",
+    sku: "IM-WE-504",
+    category: "wearables",
+    name: {
+      ka: "Xiaomi Smart Band 9",
+      en: "Xiaomi Smart Band 9",
     },
-    "description": {
-      "ka": "აბრეშუმის ბალიშის პირი 50X80 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Pure Silk Pillowcase Ivory 50×80 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "1.62\" AMOLED 60Hz ეკრანი, მეტალის ჩარჩო და 21 დღემდე ავტონომიური მუშაობა.",
+      en: "1.62\" AMOLED 60Hz display, sleek aluminum alloy frame, and up to 21 days of battery life.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ალუმინი / TPU",
+      en: "Aluminum / TPU",
     },
-    "dimensions": "50X80 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "21 დღე ბატარეა",
+    color: {
+      ka: "Midnight Black",
+      en: "Midnight Black",
     },
-    "priceGel": 460,
-    "isNew": false,
-    "isOffer": false,
-    "initialStock": 12,
-    "images": [
-      "/brand/bedroom-2.jpg"
-    ],
-    "tone": "charcoal"
+    priceGel: 139,
+    compareAtGel: 169,
+    isNew: false,
+    isOffer: true,
+    initialStock: 25,
+    images: ["/brand/we-04.jpg"],
+    tone: "blue",
   },
   {
-    "id": "be-03",
-    "slug": "bedroom-3",
-    "sku": "CC-BE-133",
-    "category": "bedroom",
-    "name": {
-      "ka": "ბალიში მიკროსფეროების შიგთავსით 60X60 სმ.",
-      "en": "Microsphere Ergonomic Pillow 60×60 cm"
+    id: "ga-01",
+    slug: "ps5-dualsense-controller",
+    sku: "IM-GA-601",
+    category: "gaming",
+    name: {
+      ka: "PlayStation 5 DualSense კონტროლერი",
+      en: "PlayStation 5 DualSense Wireless Controller",
     },
-    "description": {
-      "ka": "ბალიში მიკროსფეროების შიგთავსით 60X60 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Microsphere Ergonomic Pillow 60×60 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "ჰაპტიკური უკუკავშირი, ადაპტური ტრიგერები და ჩაშენებული მიკროფონი — თავსებადია PS5, PC და Mac-თან.",
+      en: "Haptic feedback, adaptive triggers, and built-in mic — compatible with PS5, PC, Mac, and mobile.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ABS კომპოზიტი",
+      en: "ABS Composite",
     },
-    "dimensions": "36X60 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "USB-C • Bluetooth",
+    color: {
+      ka: "Midnight Black",
+      en: "Midnight Black",
     },
-    "priceGel": 140,
-    "compareAtGel": 175,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 14,
-    "images": [
-      "/brand/bedroom-3.jpg"
-    ],
-    "tone": "stone"
+    priceGel: 239,
+    compareAtGel: 279,
+    isNew: false,
+    isOffer: true,
+    initialStock: 13,
+    images: ["/brand/ga-01.jpg"],
+    tone: "charcoal",
   },
   {
-    "id": "be-04",
-    "slug": "bedroom-4",
-    "sku": "CC-BE-134",
-    "category": "bedroom",
-    "name": {
-      "ka": "ბალიში ბავშვის მიკროსფეროების შიგთავსით 30X50 სმ.",
-      "en": "Kids Soft Cotton Pillow 30×50 cm"
+    id: "ga-02",
+    slug: "logitech-g-pro-x-superlight-2",
+    sku: "IM-GA-602",
+    category: "gaming",
+    name: {
+      ka: "Logitech G Pro X Superlight 2",
+      en: "Logitech G Pro X Superlight 2 Mouse",
     },
-    "description": {
-      "ka": "ბალიში ბავშვის მიკროსფეროების შიგთავსით 30X50 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Kids Soft Cotton Pillow 30×50 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "ულტრამსუბუქი 60 გრამიანი გეიმინგ მაუსი HERO 2 სენსორით და LIGHTFORCE ჰიბრიდული გადამრთველებით.",
+      en: "60g ultralight wireless esports mouse with HERO 2 32K sensor and LIGHTFORCE switches.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "კომპოზიტი / PTFE",
+      en: "Lightweight Composite",
     },
-    "dimensions": "30X50 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "60 გ • 95 სთ",
+    color: {
+      ka: "White",
+      en: "White",
     },
-    "priceGel": 73.6,
-    "compareAtGel": 92,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 16,
-    "images": [
-      "/brand/bedroom-4.jpg"
-    ],
-    "tone": "terracotta"
+    priceGel: 469,
+    isNew: true,
+    isOffer: false,
+    initialStock: 8,
+    images: ["/brand/ga-02.jpg"],
+    tone: "slate",
   },
   {
-    "id": "be-05",
-    "slug": "bedroom-5",
-    "sku": "CC-BE-135",
-    "category": "bedroom",
-    "name": {
-      "ka": "ბალიში ზამბარიანი 40X70 სმ.",
-      "en": "Spring Support Pillow 40×70 cm"
+    id: "ga-03",
+    slug: "keychron-k2-pro-mechanical",
+    sku: "IM-GA-603",
+    category: "gaming",
+    name: {
+      ka: "Keychron K2 Pro მექანიკური კლავიატურა",
+      en: "Keychron K2 Pro Wireless Mechanical Keyboard",
     },
-    "description": {
-      "ka": "ბალიში ზამბარიანი 40X70 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Spring Support Pillow 40×70 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "QMK/VIA პროგრამირებადი 75% მექანიკური კლავიატურა Hot-Swap სვიჩებით, Mac და Windows განლაგებით.",
+      en: "QMK/VIA programmable 75% wireless mechanical keyboard with hot-swappable switches for Mac & Windows.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ალუმინი / PBT კეიკეპები",
+      en: "Aluminum / PBT Keycaps",
     },
-    "dimensions": "40X70 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "75% • Bluetooth 5.1",
+    color: {
+      ka: "Carbon Black",
+      en: "Carbon Black",
     },
-    "priceGel": 140,
-    "compareAtGel": 175,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 3,
-    "images": [
-      "/brand/bedroom-5.jpg"
-    ],
-    "tone": "linen"
+    priceGel: 359,
+    isNew: false,
+    isOffer: false,
+    initialStock: 10,
+    images: ["/brand/ga-03.jpg"],
+    tone: "titanium",
   },
   {
-    "id": "be-06",
-    "slug": "bedroom-6",
-    "sku": "CC-BE-136",
-    "category": "bedroom",
-    "name": {
-      "ka": "საბანი STOP OCEAN PLASTIC 220X240 სმ. DOUBLE",
-      "en": "Stop Ocean Plastic Duvet 220×240 cm"
+    id: "ga-04",
+    slug: "anker-7in1-usbc-hub",
+    sku: "IM-GA-604",
+    category: "gaming",
+    name: {
+      ka: "Anker 7-in-1 USB-C ჰაბი (4K HDMI)",
+      en: "Anker 7-in-1 USB-C Hub (4K HDMI)",
     },
-    "description": {
-      "ka": "საბანი STOP OCEAN PLASTIC 220X240 სმ. DOUBLE. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Stop Ocean Plastic Duvet 220×240 cm. Crafted for modern Italian living from the Coincasa collection."
+    description: {
+      ka: "4K HDMI, 100W PD დამუხტვა, SD/microSD სლოტები და 2x USB-A პორტი ლეპტოპებისა და პლანშეტებისთვის.",
+      en: "4K HDMI, 100W PD pass-through, SD/microSD reader, and 2x USB-A ports in an aluminum body.",
     },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
+    material: {
+      ka: "ანოდირებული ალუმინი",
+      en: "Anodized Aluminum",
     },
-    "dimensions": "220X240 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
+    dimensions: "7-in-1 • 100W PD",
+    color: {
+      ka: "Space Gray",
+      en: "Space Gray",
     },
-    "priceGel": 920,
-    "compareAtGel": 1150,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 20,
-    "images": [
-      "/brand/bedroom-6.jpg"
-    ],
-    "tone": "sand"
+    priceGel: 129,
+    isNew: false,
+    isOffer: false,
+    initialStock: 17,
+    images: ["/brand/ga-04.jpg"],
+    tone: "blue",
   },
-  {
-    "id": "li-01",
-    "slug": "living-room-1",
-    "sku": "CC-LI-141",
-    "category": "living-room",
-    "name": {
-      "ka": "დეკორატიული ლანგარი 16.5X20 სმ.",
-      "en": "Ceramic Decorative Tray 16.5×20 cm"
-    },
-    "description": {
-      "ka": "დეკორატიული ლანგარი 16.5X20 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Ceramic Decorative Tray 16.5×20 cm. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
-    },
-    "dimensions": "16.5X20 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 176,
-    "compareAtGel": 220,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 10,
-    "images": [
-      "/brand/living-room-1.jpg"
-    ],
-    "tone": "charcoal"
-  },
-  {
-    "id": "li-02",
-    "slug": "living-room-2",
-    "sku": "CC-LI-142",
-    "category": "living-room",
-    "name": {
-      "ka": "დეკორატიული ლანგარი 16.5X20 სმ.",
-      "en": "Ceramic Decorative Tray Terracotta"
-    },
-    "description": {
-      "ka": "დეკორატიული ლანგარი 16.5X20 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Ceramic Decorative Tray Terracotta. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
-    },
-    "dimensions": "16.5X20 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 176,
-    "compareAtGel": 220,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 12,
-    "images": [
-      "/brand/living-room-2.jpg"
-    ],
-    "tone": "stone"
-  },
-  {
-    "id": "li-03",
-    "slug": "living-room-3",
-    "sku": "CC-LI-143",
-    "category": "living-room",
-    "name": {
-      "ka": "დეკორატიული ლანგარი 16.5X20 სმ.",
-      "en": "Ceramic Decorative Tray Sand"
-    },
-    "description": {
-      "ka": "დეკორატიული ლანგარი 16.5X20 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Ceramic Decorative Tray Sand. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
-    },
-    "dimensions": "16.5X20 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 176,
-    "compareAtGel": 220,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 14,
-    "images": [
-      "/brand/living-room-3.jpg"
-    ],
-    "tone": "terracotta"
-  },
-  {
-    "id": "li-04",
-    "slug": "living-room-4",
-    "sku": "CC-LI-144",
-    "category": "living-room",
-    "name": {
-      "ka": "საფერფლე 16.5X20 სმ.",
-      "en": "Ceramic Table Ashtray 16.5×20 cm"
-    },
-    "description": {
-      "ka": "საფერფლე 16.5X20 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Ceramic Table Ashtray 16.5×20 cm. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
-    },
-    "dimensions": "16.5X20 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 176,
-    "compareAtGel": 220,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 16,
-    "images": [
-      "/brand/living-room-4.jpg"
-    ],
-    "tone": "linen"
-  },
-  {
-    "id": "li-05",
-    "slug": "living-room-5",
-    "sku": "CC-LI-145",
-    "category": "living-room",
-    "name": {
-      "ka": "სანათი 30X48 სმ.",
-      "en": "Architectural Metal Lamp 30×48 cm"
-    },
-    "description": {
-      "ka": "სანათი 30X48 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Architectural Metal Lamp 30×48 cm. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
-    },
-    "dimensions": "30X48 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 480,
-    "compareAtGel": 600,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 3,
-    "images": [
-      "/brand/living-room-5.jpg"
-    ],
-    "tone": "sand"
-  },
-  {
-    "id": "li-06",
-    "slug": "living-room-6",
-    "sku": "CC-LI-146",
-    "category": "living-room",
-    "name": {
-      "ka": "სანათი 24X38 სმ.",
-      "en": "Table Metal Lamp 24×38 cm"
-    },
-    "description": {
-      "ka": "სანათი 24X38 სმ.. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Table Metal Lamp 24×38 cm. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
-    },
-    "dimensions": "24X38 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 392,
-    "compareAtGel": 490,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 20,
-    "images": [
-      "/brand/living-room-6.jpg"
-    ],
-    "tone": "olive"
-  },
-  {
-    "id": "ba-01",
-    "slug": "bathroom-1",
-    "sku": "CC-BA-151",
-    "category": "bathroom",
-    "name": {
-      "ka": "სახის დასაბანი ხელთათმანი",
-      "en": "Facial Cleansing Mitt"
-    },
-    "description": {
-      "ka": "სახის დასაბანი ხელთათმანი. კერამიკა / ბამბა. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Facial Cleansing Mitt. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "კერამიკა / ბამბა",
-      "en": "კერამიკა / ბამბა"
-    },
-    "dimensions": "10X12 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 15,
-    "compareAtGel": 50,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 10,
-    "images": [
-      "/brand/bathroom-1.png"
-    ],
-    "tone": "stone"
-  },
-  {
-    "id": "ba-02",
-    "slug": "bathroom-2",
-    "sku": "CC-BA-152",
-    "category": "bathroom",
-    "name": {
-      "ka": "ტონალურის მოსაცილებელი 2 ცალი დისკი",
-      "en": "Reusable Cleansing Pads (2 pcs)"
-    },
-    "description": {
-      "ka": "ტონალურის მოსაცილებელი 2 ცალი დისკი. პოლიესტერი. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Reusable Cleansing Pads (2 pcs). Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "პოლიესტერი",
-      "en": "პოლიესტერი"
-    },
-    "dimensions": "სტანდარტული",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 40,
-    "compareAtGel": 50,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 12,
-    "images": [
-      "/brand/bathroom-2.png"
-    ],
-    "tone": "terracotta"
-  },
-  {
-    "id": "ba-03",
-    "slug": "bathroom-3",
-    "sku": "CC-BA-153",
-    "category": "bathroom",
-    "name": {
-      "ka": "პირსახოცი ZEFIRO 90X150 სმ.",
-      "en": "Zefiro Cotton Bath Sheet 90×150 cm"
-    },
-    "description": {
-      "ka": "პირსახოცი ZEFIRO 90X150 სმ.. 100% კოტონი. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Zefiro Cotton Bath Sheet 90×150 cm. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "100% კოტონი",
-      "en": "100% კოტონი"
-    },
-    "dimensions": "90X150 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 144,
-    "compareAtGel": 180,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 14,
-    "images": [
-      "/brand/bathroom-3.jpg"
-    ],
-    "tone": "linen"
-  },
-  {
-    "id": "ba-04",
-    "slug": "bathroom-4",
-    "sku": "CC-BA-154",
-    "category": "bathroom",
-    "name": {
-      "ka": "პირსახოცი ZEFIRO 60X100 სმ.",
-      "en": "Zefiro Cotton Hand Towel 60×100 cm"
-    },
-    "description": {
-      "ka": "პირსახოცი ZEFIRO 60X100 სმ.. 100% კოტონი. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Zefiro Cotton Hand Towel 60×100 cm. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "100% კოტონი",
-      "en": "100% კოტონი"
-    },
-    "dimensions": "60X100 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 76.8,
-    "compareAtGel": 96,
-    "isNew": true,
-    "isOffer": true,
-    "initialStock": 16,
-    "images": [
-      "/brand/bathroom-4.jpg"
-    ],
-    "tone": "sand"
-  },
-  {
-    "id": "ba-05",
-    "slug": "bathroom-5",
-    "sku": "CC-BA-155",
-    "category": "bathroom",
-    "name": {
-      "ka": "პირსახოცი ZEFIRO 40X60 სმ.",
-      "en": "Zefiro Cotton Guest Towel 40×60 cm"
-    },
-    "description": {
-      "ka": "პირსახოცი ZEFIRO 40X60 სმ.. 100% კოტონი. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Zefiro Cotton Guest Towel 40×60 cm. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "100% კოტონი",
-      "en": "100% კოტონი"
-    },
-    "dimensions": "40X60 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 36,
-    "compareAtGel": 45,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 3,
-    "images": [
-      "/brand/bathroom-5.jpg"
-    ],
-    "tone": "olive"
-  },
-  {
-    "id": "ba-06",
-    "slug": "bathroom-6",
-    "sku": "CC-BA-156",
-    "category": "bathroom",
-    "name": {
-      "ka": "პირსახოცი ZEFIRO 90X150 სმ.",
-      "en": "Zefiro Bath Towel Sand 90×150 cm"
-    },
-    "description": {
-      "ka": "პირსახოცი ZEFIRO 90X150 სმ.. 100% კოტონი. იტალიური დიზაინი Coincasa-ს კოლექციიდან.",
-      "en": "Zefiro Bath Towel Sand 90×150 cm. Crafted for modern Italian living from the Coincasa collection."
-    },
-    "material": {
-      "ka": "100% კოტონი",
-      "en": "100% კოტონი"
-    },
-    "dimensions": "90X150 სმ.",
-    "color": {
-      "ka": "Coincasa კოლექცია",
-      "en": "Coincasa Edition"
-    },
-    "priceGel": 144,
-    "compareAtGel": 180,
-    "isNew": false,
-    "isOffer": true,
-    "initialStock": 20,
-    "images": [
-      "/brand/bathroom-6.jpg"
-    ],
-    "tone": "charcoal"
-  }
 ];
 
 export function getProductBySlug(slug: string): Product | undefined {

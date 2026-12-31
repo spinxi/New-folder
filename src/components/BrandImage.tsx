@@ -8,51 +8,51 @@ const TONE_PALETTES: Record<
   string,
   { bgTop: string; bgBottom: string; fg: string; accent: string; soft: string }
 > = {
-  terracotta: {
-    bgTop: "#F6EAE0",
-    bgBottom: "#E6CBB8",
-    fg: "#5C2719",
-    accent: "#C25E44",
-    soft: "#D9937E",
+  blue: {
+    bgTop: "#EFF6FF",
+    bgBottom: "#DBEAFE",
+    fg: "#0F172A",
+    accent: "#0071E3",
+    soft: "#93C5FD",
   },
-  linen: {
-    bgTop: "#F8F5EE",
-    bgBottom: "#E9E0D0",
-    fg: "#4A433A",
-    accent: "#B8A58B",
-    soft: "#D8CCB8",
+  slate: {
+    bgTop: "#F8FAFC",
+    bgBottom: "#E2E8F0",
+    fg: "#1E293B",
+    accent: "#475569",
+    soft: "#CBD5E1",
   },
   charcoal: {
-    bgTop: "#ECE9E3",
-    bgBottom: "#D6D1C7",
-    fg: "#1F1E1C",
-    accent: "#4A4640",
-    soft: "#9B9488",
+    bgTop: "#E2E8F0",
+    bgBottom: "#CBD5E1",
+    fg: "#0F172A",
+    accent: "#1E293B",
+    soft: "#94A3B8",
   },
-  olive: {
-    bgTop: "#EFF2EA",
-    bgBottom: "#D9DFCE",
-    fg: "#38402C",
-    accent: "#6B705C",
-    soft: "#A7AE97",
+  emerald: {
+    bgTop: "#ECFDF5",
+    bgBottom: "#D1FAE5",
+    fg: "#064E3B",
+    accent: "#059669",
+    soft: "#6EE7B7",
   },
-  sand: {
-    bgTop: "#F6EFE2",
-    bgBottom: "#E5D5BC",
-    fg: "#594731",
-    accent: "#B8956A",
-    soft: "#D7C09E",
+  indigo: {
+    bgTop: "#EEF2FF",
+    bgBottom: "#E0E7FF",
+    fg: "#1E1B4B",
+    accent: "#4F46E5",
+    soft: "#A5B4FC",
   },
-  stone: {
-    bgTop: "#F1EFEA",
-    bgBottom: "#DDD9D0",
-    fg: "#3F3D39",
-    accent: "#8C867C",
-    soft: "#C4BEB3",
+  titanium: {
+    bgTop: "#F4F4F5",
+    bgBottom: "#E4E4E7",
+    fg: "#18181B",
+    accent: "#52525B",
+    soft: "#A1A1AA",
   },
 };
 
-function EditorialArtwork({
+function TechArtwork({
   category,
   palette,
 }: {
@@ -60,88 +60,106 @@ function EditorialArtwork({
   palette: (typeof TONE_PALETTES)[string];
 }) {
   switch (category) {
-    case "tableware":
+    case "smartphones":
       return (
         <svg viewBox="0 0 240 280" className="w-full h-full" preserveAspectRatio="xMidYMid slice">
-          {/* Warm sunlit arch */}
+          <circle cx="120" cy="140" r="92" fill="#FFFFFF" fillOpacity="0.45" />
+          {/* Flagship Smartphone */}
+          <rect x="74" y="42" width="92" height="196" rx="20" fill={palette.fg} />
+          <rect x="79" y="47" width="82" height="186" rx="16" fill="#0F172A" />
+          {/* Dynamic Island */}
+          <rect x="103" y="55" width="34" height="8" rx="4" fill="#1E293B" />
+          {/* Wallpaper Gradient */}
+          <circle cx="120" cy="136" r="38" fill={palette.accent} fillOpacity="0.85" />
+          <circle cx="136" cy="158" r="28" fill={palette.soft} fillOpacity="0.65" />
+          {/* Home bar */}
+          <rect x="102" y="222" width="36" height="3" rx="1.5" fill="#FFFFFF" fillOpacity="0.55" />
+        </svg>
+      );
+    case "audio":
+      return (
+        <svg viewBox="0 0 240 280" className="w-full h-full" preserveAspectRatio="xMidYMid slice">
+          <circle cx="120" cy="140" r="88" fill="#FFFFFF" fillOpacity="0.42" />
+          {/* Over-ear ANC Headphones */}
           <path
-            d="M40 280V110C40 65.8 75.8 30 120 30C164.2 30 200 65.8 200 110V280H40Z"
-            fill="#FFFFFF"
-            fillOpacity="0.38"
+            d="M66 150V126C66 92 90 66 120 66C150 66 174 92 174 126V150"
+            stroke={palette.fg}
+            strokeWidth="10"
+            strokeLinecap="round"
+            fill="none"
           />
-          {/* Stacked artisanal plates */}
-          <ellipse cx="120" cy="212" rx="72" ry="18" fill={palette.soft} fillOpacity="0.45" />
-          <circle cx="120" cy="148" r="56" fill="#FAF7F2" stroke={palette.fg} strokeOpacity="0.22" strokeWidth="1.5" />
-          <circle cx="120" cy="148" r="44" fill="none" stroke={palette.accent} strokeWidth="2.5" strokeOpacity="0.7" />
-          <circle cx="120" cy="148" r="24" fill={palette.accent} fillOpacity="0.14" />
-          {/* Olive sprig accent */}
-          <path d="M158 190C172 172 184 152 192 130" stroke={palette.fg} strokeOpacity="0.45" strokeWidth="1.6" fill="none" />
-          <ellipse cx="174" cy="162" rx="6" ry="3" transform="rotate(-35 174 162)" fill={palette.accent} fillOpacity="0.65" />
-          <ellipse cx="185" cy="145" rx="6" ry="3" transform="rotate(-25 185 145)" fill={palette.accent} fillOpacity="0.55" />
+          <rect x="52" y="138" width="24" height="52" rx="12" fill={palette.accent} />
+          <rect x="164" y="138" width="24" height="52" rx="12" fill={palette.accent} />
+          {/* Soundwave rings */}
+          <path d="M96 170C106 180 134 180 144 170" stroke={palette.fg} strokeOpacity="0.3" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+          <path d="M104 184C112 191 128 191 136 184" stroke={palette.accent} strokeOpacity="0.5" strokeWidth="2.5" strokeLinecap="round" fill="none" />
         </svg>
       );
-    case "kitchen":
+    case "charging":
       return (
         <svg viewBox="0 0 240 280" className="w-full h-full" preserveAspectRatio="xMidYMid slice">
-          <rect x="34" y="42" width="172" height="238" rx="86" fill="#FFFFFF" fillOpacity="0.35" />
-          {/* Moka silhouette */}
-          <path d="M84 188L94 138H146L156 188H84Z" fill={palette.accent} fillOpacity="0.82" />
-          <path d="M90 138L84 96H156L150 138H90Z" fill={palette.fg} fillOpacity="0.85" />
-          <path d="M104 96L120 82L136 96H104Z" fill={palette.accent} />
-          <circle cx="120" cy="78" r="5" fill={palette.fg} />
-          <path d="M154 106H172C179 106 183 111 183 118V134C183 141 178 145 171 145H152" stroke={palette.fg} strokeWidth="5" fill="none" strokeLinecap="round" />
-          <ellipse cx="120" cy="196" rx="54" ry="10" fill={palette.fg} fillOpacity="0.12" />
+          <rect x="34" y="44" width="172" height="192" rx="28" fill="#FFFFFF" fillOpacity="0.4" />
+          {/* GaN Power Adapter */}
+          <rect x="78" y="88" width="84" height="96" rx="18" fill={palette.fg} />
+          <rect x="92" y="106" width="24" height="8" rx="4" fill={palette.accent} />
+          <rect x="92" y="122" width="24" height="8" rx="4" fill={palette.soft} />
+          {/* Lightning bolt */}
+          <path
+            d="M126 132L114 152H124L120 170L136 148H126L126 132Z"
+            fill={palette.accent}
+          />
+          {/* Cable */}
+          <path d="M120 184V216C120 226 134 232 148 232" stroke={palette.fg} strokeWidth="5" strokeLinecap="round" fill="none" />
         </svg>
       );
-    case "textiles":
+    case "cases":
       return (
         <svg viewBox="0 0 240 280" className="w-full h-full" preserveAspectRatio="xMidYMid slice">
-          {/* Folded European linen layers */}
-          <rect x="36" y="76" width="168" height="148" rx="14" fill="#FFFFFF" fillOpacity="0.48" />
-          <rect x="48" y="96" width="144" height="44" rx="8" fill={palette.soft} fillOpacity="0.65" />
-          <rect x="48" y="148" width="144" height="44" rx="8" fill={palette.accent} fillOpacity="0.55" />
-          <path d="M48 118H192M48 170H192" stroke="#FAF7F2" strokeOpacity="0.6" strokeWidth="1.5" strokeDasharray="4 4" />
-          <circle cx="120" cy="140" r="14" fill="#FAF7F2" fillOpacity="0.85" />
+          <circle cx="120" cy="140" r="88" fill="#FFFFFF" fillOpacity="0.45" />
+          {/* MagSafe Case */}
+          <rect x="74" y="46" width="92" height="188" rx="20" fill={palette.soft} fillOpacity="0.55" stroke={palette.fg} strokeWidth="2.5" />
+          {/* Camera bump */}
+          <rect x="84" y="56" width="32" height="32" rx="8" fill={palette.fg} fillOpacity="0.85" />
+          {/* MagSafe ring */}
+          <circle cx="120" cy="142" r="24" stroke="#FFFFFF" strokeWidth="6" fill="none" />
+          <rect x="117" y="172" width="6" height="16" rx="3" fill="#FFFFFF" />
         </svg>
       );
-    case "bedroom":
+    case "wearables":
       return (
         <svg viewBox="0 0 240 280" className="w-full h-full" preserveAspectRatio="xMidYMid slice">
-          <path d="M36 240V108C36 62 73 26 120 26C167 26 204 62 204 108V240H36Z" fill="#FFFFFF" fillOpacity="0.38" />
-          {/* Layered pillows & duvet fold */}
-          <rect x="52" y="106" width="64" height="42" rx="10" fill="#FAF7F2" fillOpacity="0.9" />
-          <rect x="124" y="106" width="64" height="42" rx="10" fill="#FAF7F2" fillOpacity="0.8" />
-          <rect x="44" y="138" width="152" height="72" rx="14" fill={palette.soft} fillOpacity="0.72" />
-          <path d="M44 166H196" stroke={palette.accent} strokeWidth="2.5" strokeOpacity="0.5" />
+          <circle cx="120" cy="140" r="86" fill="#FFFFFF" fillOpacity="0.4" />
+          {/* Watch Band */}
+          <rect x="98" y="44" width="44" height="192" rx="14" fill={palette.soft} />
+          {/* Watch Case */}
+          <rect x="82" y="92" width="76" height="96" rx="22" fill={palette.fg} />
+          <rect x="88" y="98" width="64" height="84" rx="18" fill="#0F172A" />
+          {/* Activity Rings */}
+          <circle cx="120" cy="140" r="22" stroke={palette.accent} strokeWidth="5" fill="none" />
+          <circle cx="120" cy="140" r="14" stroke={palette.soft} strokeWidth="4" fill="none" strokeDasharray="64 24" />
+          {/* Digital Crown */}
+          <rect x="158" y="114" width="6" height="16" rx="3" fill={palette.accent} />
         </svg>
       );
-    case "bathroom":
-      return (
-        <svg viewBox="0 0 240 280" className="w-full h-full" preserveAspectRatio="xMidYMid slice">
-          <circle cx="120" cy="136" r="76" fill="#FFFFFF" fillOpacity="0.4" />
-          {/* Marble dispenser + folded towel */}
-          <rect x="74" y="104" width="44" height="84" rx="12" fill="#FAF7F2" stroke={palette.fg} strokeOpacity="0.2" strokeWidth="1.5" />
-          <path d="M96 104V86M96 86H114" stroke={palette.accent} strokeWidth="3.5" strokeLinecap="round" />
-          <rect x="126" y="134" width="48" height="54" rx="10" fill={palette.soft} fillOpacity="0.8" />
-          <path d="M126 154H174M126 170H174" stroke="#FAF7F2" strokeOpacity="0.7" strokeWidth="2" />
-        </svg>
-      );
+    case "gaming":
     default:
       return (
         <svg viewBox="0 0 240 280" className="w-full h-full" preserveAspectRatio="xMidYMid slice">
-          {/* Italian colonnade arch + sculptural terracotta vase */}
-          <path d="M42 260V104C42 60 77 26 120 26C163 26 198 60 198 104V260H42Z" fill="#FFFFFF" fillOpacity="0.4" />
+          <circle cx="120" cy="140" r="88" fill="#FFFFFF" fillOpacity="0.42" />
+          {/* Wireless Game Controller */}
           <path
-            d="M92 204C92 168 104 148 108 118H132C136 148 148 168 148 204H92Z"
-            fill={palette.accent}
-            fillOpacity="0.85"
+            d="M72 118C72 104 84 96 98 96H142C156 96 168 104 168 118L178 168C180 180 168 188 158 180L142 166H98L82 180C72 188 60 180 62 168L72 118Z"
+            fill={palette.fg}
           />
-          <rect x="103" y="110" width="34" height="8" rx="4" fill={palette.fg} fillOpacity="0.75" />
-          {/* Botanical branch */}
-          <path d="M120 110C122 86 134 68 148 56" stroke={palette.fg} strokeOpacity="0.55" strokeWidth="1.8" fill="none" />
-          <ellipse cx="136" cy="76" rx="8" ry="4" transform="rotate(-30 136 76)" fill={palette.soft} />
-          <ellipse cx="114" cy="84" rx="7" ry="3.5" transform="rotate(25 114 84)" fill={palette.soft} />
-          <ellipse cx="120" cy="212" rx="44" ry="8" fill={palette.fg} fillOpacity="0.12" />
+          {/* D-pad */}
+          <path d="M90 124V140M82 132H98" stroke={palette.soft} strokeWidth="4" strokeLinecap="round" />
+          {/* Action buttons */}
+          <circle cx="146" cy="126" r="3.5" fill={palette.accent} />
+          <circle cx="154" cy="134" r="3.5" fill={palette.soft} />
+          <circle cx="138" cy="134" r="3.5" fill={palette.soft} />
+          <circle cx="146" cy="142" r="3.5" fill={palette.accent} />
+          {/* Touchpad */}
+          <rect x="106" y="102" width="28" height="16" rx="4" fill="#334155" />
         </svg>
       );
   }
@@ -150,7 +168,7 @@ function EditorialArtwork({
 export function BrandImage({
   src,
   alt,
-  tone = "sand",
+  tone = "slate",
   category,
   label,
   className = "",
@@ -166,7 +184,7 @@ export function BrandImage({
   const [failed, setFailed] = useState(false);
 
   const hasExactFile = src && availableBrandFiles.includes(src);
-  const palette = TONE_PALETTES[tone] || TONE_PALETTES.sand;
+  const palette = TONE_PALETTES[tone] || TONE_PALETTES.slate;
 
   if (hasExactFile && !failed) {
     return (
@@ -189,7 +207,7 @@ export function BrandImage({
       }}
       aria-label={alt}
     >
-      <EditorialArtwork category={category} palette={palette} />
+      <TechArtwork category={category} palette={palette} />
       {label ? (
         <span className="absolute bottom-2.5 left-3 right-3 text-center text-[10px] font-medium tracking-[0.14em] uppercase opacity-70 line-clamp-1">
           {label}

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Noto_Sans_Georgian } from "next/font/google";
+import { Space_Grotesk, Noto_Sans_Georgian } from "next/font/google";
 import "./globals.css";
 import { StoreProvider } from "@/context/StoreContext";
 import { scanBrandAssets } from "@/lib/brand-assets";
@@ -13,17 +13,17 @@ const notoGeorgian = Noto_Sans_Georgian({
   display: "swap",
 });
 
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Coincasa Georgia — Concept Redesign Demo",
+  title: "i-mobile.ge — სმარტფონები და ტექნიკა | Concept Demo",
   description:
-    "Private concept redesign prototype for Coincasa Georgia. Not the official Coincasa website.",
+    "i-mobile.ge concept storefront — smartphones, audio, charging, cases, smartwatches, and gaming gear in Tbilisi, Georgia.",
   robots: {
     index: false,
     follow: false,
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#FAF7F2",
+  themeColor: "#F8FAFC",
 };
 
 export default function RootLayout({
@@ -52,7 +52,7 @@ export default function RootLayout({
   return (
     <html
       lang="ka"
-      className={`${notoGeorgian.variable} ${cormorant.variable} h-full`}
+      className={`${notoGeorgian.variable} ${spaceGrotesk.variable} h-full`}
     >
       <body className="min-h-full flex flex-col bg-cream text-charcoal antialiased">
         <StoreProvider

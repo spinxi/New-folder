@@ -1,12 +1,12 @@
 export type Language = "ka" | "en";
 
 export type CategorySlug =
-  | "tableware"
-  | "kitchen"
-  | "textiles"
-  | "bedroom"
-  | "living-room"
-  | "bathroom";
+  | "smartphones"
+  | "audio"
+  | "charging"
+  | "cases"
+  | "wearables"
+  | "gaming";
 
 export interface LocalizedText {
   ka: string;
@@ -37,7 +37,7 @@ export interface Product {
   isOffer?: boolean;
   initialStock: number;
   images: string[];
-  tone: "terracotta" | "linen" | "charcoal" | "olive" | "sand" | "stone";
+  tone: "blue" | "slate" | "charcoal" | "emerald" | "indigo" | "titanium";
 }
 
 export interface CartItem {

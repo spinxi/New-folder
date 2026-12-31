@@ -22,14 +22,14 @@ import {
 } from "@/data/seed-admin";
 
 const STORAGE_KEYS = {
-  lang: "coincasa_demo_lang",
-  cart: "coincasa_demo_cart",
-  wishlist: "coincasa_demo_wishlist",
-  stock: "coincasa_demo_stock",
-  orders: "coincasa_demo_orders",
-  invoices: "coincasa_demo_invoices",
-  ledger: "coincasa_demo_ledger",
-  profile: "coincasa_demo_profile",
+  lang: "imobile_demo_lang",
+  cart: "imobile_demo_cart",
+  wishlist: "imobile_demo_wishlist",
+  stock: "imobile_demo_stock",
+  orders: "imobile_demo_orders",
+  invoices: "imobile_demo_invoices",
+  ledger: "imobile_demo_ledger",
+  profile: "imobile_demo_profile",
 } as const;
 
 export interface UserProfile {
@@ -40,10 +40,10 @@ export interface UserProfile {
 }
 
 const DEFAULT_PROFILE: UserProfile = {
-  name: "ნინო ბერიძე",
+  name: "გიორგი კვარაცხელია",
   phone: "+995 599 42 18 09",
   city: "თბილისი",
-  address: "ი. ჭავჭავაძის გამზ. 37მ",
+  address: "პეკინის გამზ. 24",
 };
 
 export interface PlaceOrderInput {
@@ -136,46 +136,53 @@ export function StoreProvider({
   const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
-    const savedLang = readJson<Language>(STORAGE_KEYS.lang, "ka");
-    setLangState(savedLang === "en" ? "en" : "ka");
-    setCart(readJson<CartItem[]>(STORAGE_KEYS.cart, []));
-    setWishlist(readJson<string[]>(STORAGE_KEYS.wishlist, []));
-    setProfile(readJson<UserProfile>(STORAGE_KEYS.profile, DEFAULT_PROFILE));
+    let active = true;
+    queueMicrotask(() => {
+      if (!active) return;
+      const savedLang = readJson<Language>(STORAGE_KEYS.lang, "ka");
+      setLangState(savedLang === "en" ? "en" : "ka");
+      setCart(readJson<CartItem[]>(STORAGE_KEYS.cart, []));
+      setWishlist(readJson<string[]>(STORAGE_KEYS.wishlist, []));
+      setProfile(readJson<UserProfile>(STORAGE_KEYS.profile, DEFAULT_PROFILE));
 
-    const savedStock = readJson<Record<string, number> | null>(
-      STORAGE_KEYS.stock,
-      null
-    );
-    if (savedStock) {
-      setStock({ ...getInitialStockMap(), ...savedStock });
-    } else {
-      const initial = getInitialStockMap();
-      setStock(initial);
-      writeJson(STORAGE_KEYS.stock, initial);
-    }
+      const savedStock = readJson<Record<string, number> | null>(
+        STORAGE_KEYS.stock,
+        null
+      );
+      if (savedStock) {
+        setStock({ ...getInitialStockMap(), ...savedStock });
+      } else {
+        const initial = getInitialStockMap();
+        setStock(initial);
+        writeJson(STORAGE_KEYS.stock, initial);
+      }
 
-    const savedOrders = readJson<Order[] | null>(STORAGE_KEYS.orders, null);
-    if (savedOrders) {
-      setOrders(savedOrders);
-    } else {
-      writeJson(STORAGE_KEYS.orders, INITIAL_SEED_ORDERS);
-    }
+      const savedOrders = readJson<Order[] | null>(STORAGE_KEYS.orders, null);
+      if (savedOrders) {
+        setOrders(savedOrders);
+      } else {
+        writeJson(STORAGE_KEYS.orders, INITIAL_SEED_ORDERS);
+      }
 
-    const savedInvoices = readJson<Invoice[] | null>(STORAGE_KEYS.invoices, null);
-    if (savedInvoices) {
-      setInvoices(savedInvoices);
-    } else {
-      writeJson(STORAGE_KEYS.invoices, INITIAL_SEED_INVOICES);
-    }
+      const savedInvoices = readJson<Invoice[] | null>(STORAGE_KEYS.invoices, null);
+      if (savedInvoices) {
+        setInvoices(savedInvoices);
+      } else {
+        writeJson(STORAGE_KEYS.invoices, INITIAL_SEED_INVOICES);
+      }
 
-    const savedLedger = readJson<LedgerEntry[] | null>(STORAGE_KEYS.ledger, null);
-    if (savedLedger) {
-      setLedger(savedLedger);
-    } else {
-      writeJson(STORAGE_KEYS.ledger, INITIAL_SEED_LEDGER);
-    }
+      const savedLedger = readJson<LedgerEntry[] | null>(STORAGE_KEYS.ledger, null);
+      if (savedLedger) {
+        setLedger(savedLedger);
+      } else {
+        writeJson(STORAGE_KEYS.ledger, INITIAL_SEED_LEDGER);
+      }
 
-    setHydrated(true);
+      setHydrated(true);
+    });
+    return () => {
+      active = false;
+    };
   }, []);
 
   const setLang = (next: Language) => {
@@ -301,7 +308,7 @@ export function StoreProvider({
     const totalGel = subtotalGel + shippingGel;
 
     const seq = 1042 + orders.length - INITIAL_SEED_ORDERS.length;
-    const orderId = `CG-2026-${seq}`;
+    const orderId = `IM-2026-${seq}`;
     const invoiceNumber = `INV-2026-${seq}`;
     const waybillNumber = `WB-${74302 + orders.length}`;
     const now = new Date().toISOString();
@@ -315,7 +322,7 @@ export function StoreProvider({
       city: input.city,
       address:
         input.fulfillment === "pickup"
-          ? "Coincasa თბილისი (ფილიალი)"
+          ? "i-mobile.ge თბილისი (ბახტრიონის ქ. 11ა)"
           : input.address,
       fulfillment: input.fulfillment,
       paymentLast4: input.paymentLast4 || "4242",

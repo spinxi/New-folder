@@ -13,14 +13,14 @@ export function Footer() {
       <div className="max-w-6xl mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-border-warm">
           <div>
-            <p className="font-display text-2xl font-semibold tracking-[0.12em] text-charcoal">
-              COINCASA
+            <p className="font-display text-2xl font-bold tracking-tight text-charcoal">
+              i-mobile<span className="text-terracotta">.ge</span>
             </p>
             <p className="text-xs text-muted mt-1">{t(lang, "brandTagline")}</p>
             <p className="text-xs text-muted mt-3 leading-relaxed">
               {lang === "ka"
-                ? "თბილისი • ყოველდღე 10:00 – 22:00"
-                : "Tbilisi • Daily 10:00 – 22:00"}
+                ? "თბილისი, ბახტრიონის ქ. №11ა • +995 32 250 22 12 • ყოველდღე 11:00 – 21:00"
+                : "Tbilisi, 11a Bakhtrioni St. • +995 32 250 22 12 • Daily 11:00 – 21:00"}
             </p>
           </div>
 
@@ -61,10 +61,10 @@ export function Footer() {
 
         <div className="pt-6 text-center text-xs text-muted">
           <p className="font-medium text-charcoal/80">
-            Concept demo, not the official Coincasa website
+            Concept demo for i-mobile.ge — not the official storefront
           </p>
           <p className="mt-1 opacity-80">
-            კონცეფციის დემო — არ არის Coincasa-ს ოფიციალური ვებგვერდი
+            კონცეფციის დემო — არ არის i-mobile.ge-ს ოფიციალური ვებგვერდი
           </p>
         </div>
       </div>

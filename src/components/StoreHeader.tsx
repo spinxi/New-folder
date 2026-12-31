@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Heart, ShoppingBag, User } from "lucide-react";
+import { Heart, ShoppingBag, Smartphone, User } from "lucide-react";
 import { useStore } from "@/context/StoreContext";
 import { t } from "@/lib/i18n";
 
@@ -14,23 +14,28 @@ export function StoreHeader() {
         <Link
           href="/"
           className="flex items-center gap-2.5 min-h-[44px] py-1"
-          aria-label="Coincasa Georgia Home"
+          aria-label="i-mobile.ge Home"
         >
           {logoUrl ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img
               src={logoUrl}
-              alt="Coincasa"
-              className="h-8 md:h-9 w-auto object-contain rounded-sm mix-blend-multiply"
+              alt="i-mobile.ge"
+              className="h-8 md:h-9 w-auto object-contain rounded-sm"
             />
           ) : (
-            <div className="flex flex-col leading-none">
-              <span className="font-display text-xl md:text-2xl font-semibold tracking-[0.12em] text-charcoal">
-                COINCASA
+            <div className="flex items-center gap-2.5">
+              <span className="w-8 h-8 rounded-lg bg-charcoal text-cream flex items-center justify-center shadow-xs">
+                <Smartphone className="w-4 h-4 text-terracotta" />
               </span>
-              <span className="text-[9px] uppercase tracking-[0.28em] text-terracotta font-medium">
-                Georgia
-              </span>
+              <div className="flex flex-col leading-none">
+                <span className="font-display text-lg md:text-xl font-bold tracking-tight text-charcoal">
+                  i-mobile<span className="text-terracotta">.ge</span>
+                </span>
+                <span className="text-[9px] uppercase tracking-[0.2em] text-muted font-semibold">
+                  Tbilisi • Tech
+                </span>
+              </div>
             </div>
           )}
         </Link>

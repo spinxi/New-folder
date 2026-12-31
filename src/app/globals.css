@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --bg-cream: #FAF7F2;
-  --bg-sand: #F2ECE1;
+  --bg-cream: #F8FAFC;
+  --bg-sand: #EFF4F8;
   --bg-card: #FFFFFF;
-  --ink-charcoal: #1F1E1C;
-  --ink-muted: #625D56;
-  --accent-terracotta: #C25E44;
-  --accent-terracotta-dark: #A64B34;
-  --accent-olive: #6B705C;
-  --border-warm: #E5DEC9;
+  --ink-charcoal: #0F172A;
+  --ink-muted: #64748B;
+  --accent-terracotta: #0071E3;
+  --accent-terracotta-dark: #0058B0;
+  --accent-olive: #059669;
+  --border-warm: #E2E8F0;
 }
 
 @theme inline {
@@ -23,7 +23,7 @@
   --color-olive: var(--accent-olive);
   --color-border-warm: var(--border-warm);
   --font-sans: var(--font-noto-georgian), system-ui, -apple-system, sans-serif;
-  --font-display: var(--font-cormorant), var(--font-noto-georgian), Georgia, serif;
+  --font-display: var(--font-space-grotesk), var(--font-noto-georgian), system-ui, sans-serif;
 }
 
 html,

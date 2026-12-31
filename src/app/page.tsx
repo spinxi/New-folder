@@ -16,10 +16,10 @@ export default function HomePage() {
 
   const newArrivals = PRODUCTS.filter((p) => p.isNew).slice(0, 6);
   const offers = PRODUCTS.filter((p) => p.isOffer).slice(0, 8);
-  const curatedTable = [
-    getProductById("ta-01"),
-    getProductById("ta-05"),
-    getProductById("te-03"),
+  const flagshipEcosystem = [
+    getProductById("sm-01"),
+    getProductById("au-01"),
+    getProductById("we-01"),
   ].filter((p): p is NonNullable<typeof p> => Boolean(p));
 
   return (
@@ -27,8 +27,8 @@ export default function HomePage() {
       {/* Subtle Top Announcement */}
       <div className="bg-charcoal text-cream text-[11px] py-2 px-4 text-center tracking-wide">
         {lang === "ka"
-          ? "Milano • Tbilisi — უფასო მიტანა 200 ₾-დან"
-          : "Milano • Tbilisi — Complimentary delivery over 200 ₾"}
+          ? "i-mobile.ge • ბახტრიონის ქ. №11ა • უფასო მიტანა 200 ₾-დან • Wolt & Glovo"
+          : "i-mobile.ge • 11a Bakhtrioni St, Tbilisi • Free delivery over 200 ₾"}
       </div>
 
       <StoreHeader />
@@ -42,7 +42,7 @@ export default function HomePage() {
                 <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-terracotta mb-3">
                   {t(lang, "heroEyebrow")}
                 </span>
-                <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-charcoal leading-[1.1] tracking-tight">
+                <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-charcoal leading-[1.08] tracking-tight">
                   {t(lang, "heroTitle")}
                 </h1>
                 <p className="mt-4 text-sm md:text-base text-muted leading-relaxed">
@@ -69,9 +69,9 @@ export default function HomePage() {
               <div className="md:col-span-7 aspect-[16/10] md:aspect-auto md:min-h-[440px] order-1 md:order-2 relative bg-sand">
                 <BrandImage
                   src="/brand/hero.jpg"
-                  alt="Coincasa Italia"
-                  tone="terracotta"
-                  category="living-room"
+                  alt="i-mobile.ge Flagship Tech"
+                  tone="blue"
+                  category="smartphones"
                 />
               </div>
             </div>
@@ -85,7 +85,7 @@ export default function HomePage() {
               <p className="text-[11px] uppercase tracking-[0.2em] text-terracotta font-semibold">
                 {t(lang, "categoriesSubtitle")}
               </p>
-              <h2 className="font-display text-2xl md:text-3xl font-semibold text-charcoal mt-0.5">
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-charcoal mt-0.5">
                 {t(lang, "categoriesTitle")}
               </h2>
             </div>
@@ -113,7 +113,7 @@ export default function HomePage() {
                     category={cat.slug}
                     className="group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/20 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/25 to-transparent" />
                 </div>
                 <div className="relative z-10 p-4 text-white">
                   <h3 className="text-base md:text-lg font-semibold leading-snug">
@@ -128,10 +128,10 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* New Arrivals (swipeable on mobile) */}
+        {/* New Releases (swipeable on mobile) */}
         <section className="max-w-6xl mx-auto px-4 pb-12 md:pb-16">
           <div className="flex items-end justify-between mb-5">
-            <h2 className="font-display text-2xl md:text-3xl font-semibold text-charcoal">
+            <h2 className="font-display text-2xl md:text-3xl font-bold text-charcoal">
               {t(lang, "newArrivalsTitle")}
             </h2>
             <Link
@@ -155,22 +155,22 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Curated Look Spotlight */}
+        {/* Curated Ecosystem Spotlight */}
         <section className="max-w-6xl mx-auto px-4 pb-12 md:pb-16">
           <div className="rounded-2xl bg-sand border border-border-warm p-5 md:p-9">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-6">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.2em] text-terracotta font-semibold">
-                  La Tavola Italiana
+                  Apple Ecosystem • Tbilisi
                 </p>
-                <h2 className="font-display text-2xl md:text-3xl font-semibold text-charcoal mt-1">
+                <h2 className="font-display text-2xl md:text-3xl font-bold text-charcoal mt-1">
                   {lang === "ka"
-                    ? "სუფრის სერვირება იტალიურ სტილში"
-                    : "Shop the Italian Dining Table"}
+                    ? "სრული Apple ეკოსისტემა"
+                    : "Shop the Flagship Ecosystem"}
                 </h2>
               </div>
               <Link
-                href="/category/tableware"
+                href="/category/smartphones"
                 className="text-xs font-medium text-charcoal hover:text-terracotta inline-flex items-center gap-1.5"
               >
                 <span>{t(lang, "heroCta")}</span>
@@ -179,7 +179,7 @@ export default function HomePage() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              {curatedTable.map((item) => (
+              {flagshipEcosystem.map((item) => (
                 <ProductCard key={item.id} product={item} />
               ))}
             </div>
@@ -189,7 +189,7 @@ export default function HomePage() {
         {/* Special Offers */}
         <section className="max-w-6xl mx-auto px-4 pb-14 md:pb-20">
           <div className="flex items-end justify-between mb-5">
-            <h2 className="font-display text-2xl md:text-3xl font-semibold text-charcoal">
+            <h2 className="font-display text-2xl md:text-3xl font-bold text-charcoal">
               {t(lang, "offersTitle")}
             </h2>
             <Link
